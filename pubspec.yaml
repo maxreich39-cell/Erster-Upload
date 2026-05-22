@@ -1,0 +1,32 @@
+name: banking_ui
+description: A new Flutter project.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  sparkasse_dart_plugin_stub:
+    path: plugins/sparkasse_dart_plugin_stub
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/bottom_nav/
+    - assets/quick_actions/
+    - assets/transaction_icons/
